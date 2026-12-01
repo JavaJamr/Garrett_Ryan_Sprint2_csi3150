@@ -83,6 +83,8 @@ function App() {
       <h1>OU CSE Semester Course Planner</h1>
       <p>Double Click to add a course</p>
       <p>Selected Courses: {selectedCourses.length}</p>
+      <p>Credits: {selectedCourses.length*4}</p>
+      
 
       <CourseList courses={COURSES} onAddCourse={handleAddCourse} onRemoveCourse={handleRemoveCourse}/>
 
